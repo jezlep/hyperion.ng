@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeremy's Photography</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #111;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .fade-in {
+            animation: fadeInAnimation 2s ease-in-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeInAnimation {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header.fade-in {
+            animation-delay: 0.5s;
+        }
+
+        main.fade-in {
+            animation-delay: 1s;
+        }
+
+        h1 {
+            font-size: 3.5vw;
+            margin-bottom: 1rem;
+            letter-spacing: 0.1rem;
+            font-weight: 300;
+        }
+
+        p {
+            font-size: 1.5vw;
+            max-width: 60ch;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+    </style>
+</head>
+<body>
+    <header class="fade-in">
+        <h1>Jeremy's Photography: Capturing the Magic of the Night</h1>
+    </header>
+    <main class="fade-in">
+        <p>Welcome to the portfolio of Jeremy, a photographer based in the beautiful Channel Islands of Guernsey. Specializing in the ethereal arts of night photography and light painting, Jeremy transforms nocturnal scenes into magical, breathtaking works of art. Explore the gallery to witness how creativity and darkness dance together.</p>
+    </main>
+</body>
+</html>
