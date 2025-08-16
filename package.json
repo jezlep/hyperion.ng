@@ -1,0 +1,12 @@
+{
+  "name": "screenshare-to-lgtv",
+  "version": "1.0.0",
+  "description": "An app to screen share a computer screen to an LG TV.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.0.0"
+  }
+}
