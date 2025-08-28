@@ -1,0 +1,14 @@
+{
+	"name" : "Floppy Bird 3D",
+	"script" : "floppy-bird.py",
+	"args" :
+	{
+		"speed": 1.0,
+		"bird_color": [255, 255, 0],
+		"pipe_color": [0, 255, 0],
+		"sky_color": [135, 206, 235],
+		"bird_size": 2,
+		"pipe_width": 2,
+		"pipe_gap": 4
+	}
+}

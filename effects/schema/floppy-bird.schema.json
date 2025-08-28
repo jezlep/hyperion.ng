@@ -1,0 +1,59 @@
+{
+	"type":"object",
+	"script": "floppy-bird.py",
+	"title": "Floppy Bird 3D",
+	"required": true,
+	"properties": {
+		"speed": {
+			"type": "number",
+			"title": "Speed",
+			"default": 1.0,
+			"minimum": 0.1,
+			"step": 0.1,
+			"propertyOrder": 1
+		},
+		"bird_color": {
+			"type": "array",
+			"title": "Bird Color",
+			"format": "color",
+			"default": [255, 255, 0],
+			"propertyOrder": 2
+		},
+		"pipe_color": {
+			"type": "array",
+			"title": "Pipe Color",
+			"format": "color",
+			"default": [0, 255, 0],
+			"propertyOrder": 3
+		},
+		"sky_color": {
+			"type": "array",
+			"title": "Sky Color",
+			"format": "color",
+			"default": [135, 206, 235],
+			"propertyOrder": 4
+		},
+		"bird_size": {
+			"type": "integer",
+			"title": "Bird Size",
+			"default": 2,
+			"minimum": 1,
+			"propertyOrder": 5
+		},
+		"pipe_width": {
+			"type": "integer",
+			"title": "Pipe Width (duration in frames)",
+			"default": 3,
+			"minimum": 1,
+			"propertyOrder": 6
+		},
+		"pipe_gap": {
+			"type": "integer",
+			"title": "Pipe Gap Size",
+			"default": 8,
+			"minimum": 2,
+			"propertyOrder": 7
+		}
+	},
+	"additionalProperties": false
+}
